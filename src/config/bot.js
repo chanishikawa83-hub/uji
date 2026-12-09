@@ -4,7 +4,7 @@ export const botConfig = {
   // =========================
   // BOT PRESENCE (what users see under the bot name)
   // =========================
-  // `status` options:
+  // `status` options:dnd
   // - "online"    = green dot
   // - "idle"      = yellow moon
   // - "dnd"       = red do-not-disturb
@@ -14,7 +14,7 @@ export const botConfig = {
     status: "online",
 
     // Activity lines shown under the bot name.
-    // `type` number mapping from Discord:
+    // `type` number mapping from Discord:1
     // 0 = Playing
     // 1 = Streaming
     // 2 = Listening
@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        state: "uji own me",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
