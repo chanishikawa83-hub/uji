@@ -9,7 +9,7 @@ export default {
         .setName('song')
         .setDescription('Show the current music song')
         .addIntegerOption((opt) =>
-            opt.setName('page').setDescription('Page number').setMinValue(1),
+            opt.setName('page').setDescription('Page number').setMinValue(2),
         ),
 
     async execute(interaction, config, client) {
