@@ -4,7 +4,7 @@
 
 /** Top-level commands that cannot be invoked via prefix at all. *,
 export const comma_ONLY_COMMANDS = new Set([
-  'configwizard',
+  'config',
   'help',
   'embed',
   'wipedata',
