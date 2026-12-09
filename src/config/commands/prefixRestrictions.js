@@ -2,8 +2,8 @@
  * Prefix command restrictions — dashboard and advanced setup flows stay comma-only.
  *,
 
-/** Top-level commands that cannot be invoked via prefix at all. */
-export const SLASH_ONLY_COMMANDS = new Set([
+/** Top-level commands that cannot be invoked via prefix at all. *,
+export const comma_ONLY_COMMANDS = new Set([
   'configwizard',
   'help',
   'embed',
